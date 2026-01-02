@@ -1,0 +1,498 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em;
+}
+
+.circle{
+    margin-left: 4.5em;
+    padding: 1.em;
+}
+
+/* .main-heading{
+    color: rgb(127, 194, 127);
+    margin-left: 1em;
+    font-size: 40px;
+} */
+
+a{
+    text-decoration: none;
+    color: black;
+    font-size: small;
+    margin-right: 30px;
+}
+
+.help{
+    width: 90px;
+    height: 30px;
+    background-color: rgb(127, 194, 127);
+    color: white;
+    border: none;
+    font-size: small;
+    font-weight: normal;
+    text-align: center;
+    margin-right: 3.5em;
+    border-radius: 5px;
+}
+
+.heading{
+    margin-left: 4.8em;
+    font-weight: bolder;
+    font-size: large;
+    display: flex;
+    justify-content: space-around;
+    margin-left: 2.5em;
+    gap: 40px;
+    padding-top: 2em;
+}
+
+.para{
+    color: rgb(143, 140, 140);
+    font-weight: normal;
+}
+
+.download{
+    background-color: black;
+    color: white;
+    margin-top: 2.5em;
+    height: 3em;
+    width: 10em;
+    font-weight: bold;
+    border: none;
+    border-radius: 3px;
+    font-size: small;
+}
+
+#Play{
+    margin-right: 0.5em;
+    font-size: medium;
+}
+
+.img-2{
+    margin-right: 2em;
+    width: 290px;
+    height: 270px;
+}
+
+.box{
+    background-color: rgb(102, 215, 102);
+    color: white;
+    box-shadow: 0 0 10px white;
+    font-weight: bold;
+    padding-bottom: 2em;
+    padding-top: 2em;
+    display: flex;
+    margin-left: 5em;
+    margin-right: 3em;
+    border-radius: 5px;
+}
+
+.let{
+    padding-left: 4em;
+}
+
+input{
+    width: 30em;
+    margin-left: 6em;
+    border: none;
+    border-radius: 3px;
+    padding-left: 18px;
+    height: 35px;
+    font-size: bold;
+}
+
+.apply{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    border: none;
+    margin-left: 0.5em;
+    width: 10em;
+    height: 2.5em;
+    border-radius: 3px;
+}
+
+.how{
+    text-align: center;
+}
+
+span{
+    color: rgb(102, 215, 102);
+}
+
+.and{
+    color: rgb(143, 140, 140);
+    text-align: center;
+    padding: 1em;
+}
+
+/* .circle-container{
+    position: relative;
+    display: flex;
+    justify-content: center;  
+    align-items: center;    
+    padding: 3em;
+}
+
+.green-circle{
+    width: 150px;             
+    height: 150px;
+    background-color: green;
+    border-radius: 50%;        
+} */
+
+.box-0{
+    padding-top: 5em;
+    padding-bottom: 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4em;
+}
+
+.box-2{
+    margin-left: 6.4em;
+}
+
+.box-3{
+    margin-left: 6.7em;
+    padding: 0.5em;
+    color: rgb(143, 140, 140);
+}
+
+.box-5{
+    margin-bottom: 2em ;
+    margin-left: 6.3em;
+}
+
+.box-6{
+    margin-left: 7.1em;
+    color: rgb(143, 140, 140);
+    position: relative;
+    top: -2em;
+}
+
+.box-p{
+    margin-left: 7.3em;
+    color: rgb(143, 140, 140);
+    position: relative;
+    top: -2em;
+}
+
+.box-7{
+    margin-left: 6.4em;
+}
+
+.box-8{
+    margin-left: 6.6em;
+    padding: 0.5em;
+    color: rgb(143, 140, 140);
+}
+
+.box-10{
+    margin-bottom: 2em ;
+    margin-left: 6.4em;
+}
+
+.tere{
+    text-align: center;
+    padding: 1em;
+}
+
+.sp-1{
+    color: rgb(102, 215, 102);
+    margin-left: 1.9em;
+    font-size: 40px;
+}
+
+.sp-2{
+    margin-left: 1.2em;
+    font-size: 40px;
+    color: rgb(102, 240, 102);
+}
+
+.sp-3{
+    margin-left: 2.6em;
+    font-size: 40px;
+    color: rgb(102, 240, 102);
+}
+
+.sp-4{
+    margin-left: 2.2em;
+    font-size: 40px;
+    color: rgb(102, 240, 102);
+}
+
+/* impotant */
+.box-11{
+    padding-top: 5em;
+    padding-bottom: 2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3em;
+}
+
+.box-11{
+    box-shadow: 0 0 10px rgb(217, 196, 159);
+    margin-left: 5em;
+    margin-right: 5em;
+    height: 10em;
+    border-radius: 5px;
+}
+
+.pp{
+    font-size: 30px;
+    font-weight: bolder;
+    margin-left: 1.2em;
+}
+
+.fl{
+    margin-left: 2em;
+}
+
+.you{
+    color: rgb(143, 140, 140);
+    padding: 1em;
+    margin-left: 1.3em;
+}
+
+.clock{
+    margin-right: 4em;
+    width: 7em;
+}
+/* important */
+
+.box-13{
+    box-shadow: 0 0 10px rgb(217, 196, 159);
+    height: 12em;
+    padding: 2em;
+    margin-left: 5em;
+    margin-right: 5em;
+    border-radius: 5px;
+}
+
+.box-14{
+    display: flex;
+}
+
+.last-logo{
+    width: 6em;
+}
+
+h3{
+    margin-left: 6em;
+    font-size: large;
+}
+
+.gazdar{
+    margin-left: 12.5em;
+    color: rgb(143, 140, 140);
+    font-size: medium;
+    padding: 0.5em;
+    display: flex;
+}
+
+.download-1{
+    background-color: black;
+    color: white;
+    font-size: bold;
+    margin-left: 10em;
+    width: 9em;
+    height: 3em;
+    border: none;
+    border-radius: 3px;
+}
+
+.download-2{
+    background-color: black;
+    color: white;
+    font-size: small;
+    font-weight: bold;
+    margin-left: 2em;
+    width: 9em;
+    height: 3em;
+    border: none;
+    border-radius: 3px;
+}
+
+
+
+
+
+/* RESPONSIVE */
+
+
+/* =========================
+   GLOBAL FIX
+========================= */
+*{
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 768px){
+
+/* ===== NAVBAR ===== */
+.container{
+    flex-direction: column;
+    padding: 1em;
+    gap: 15px;
+}
+
+.circle{
+    margin-left: 0;
+}
+
+.container div{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+a{
+    margin-right: 0;
+}
+
+.help{
+    margin-right: 0;
+}
+
+/* ===== HERO SECTION ===== */
+.heading{
+    flex-direction: column;
+    margin-left: 0;
+    padding: 1em;
+    text-align: center;
+}
+
+.img-1 h2{
+    font-size: 22px;
+}
+
+.para{
+    font-size: 14px;
+}
+
+.download{
+    width: 100%;
+    margin-top: 10px;
+}
+
+.img-2{
+    width: 220px;
+    margin: auto;
+}
+
+/* ===== GREEN BOX ===== */
+.box{
+    flex-direction: column;
+    margin: 1em;
+    gap: 15px;
+    text-align: center;
+}
+
+.let{
+    padding-left: 0;
+}
+
+input{
+    width: 100%;
+    margin-left: 0;
+}
+
+.apply{
+    width: 100%;
+}
+
+/* ===== HOW TERE WORKS ===== */
+.box-0{
+    flex-direction: column;
+    padding: 1em;
+    gap: 30px;
+    text-align: center;
+}
+
+.box-2,
+.box-3,
+.box-5,
+.box-6,
+.box-7,
+.box-8,
+.box-10,
+.box-p{
+    margin-left: 0;
+    position: static;
+}
+
+/* ===== BENEFITS ===== */
+.box-11{
+    flex-direction: column;
+    height: auto;
+    margin: 1em;
+    padding: 2em 1em;
+    gap: 15px;
+    text-align: center;
+}
+
+.pp,
+.fl,
+.you{
+    margin-left: 0;
+}
+
+.clock{
+    margin-right: 0;
+    width: 120px;
+}
+
+/* ===== FOOTER ===== */
+.box-13{
+    height: auto;
+    margin: 1em;
+    padding: 2em 1em;
+    text-align: center;
+}
+
+.box-14{
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+h3{
+    margin-left: 0;
+}
+
+.gazdar{
+    margin-left: 0;
+    justify-content: center;
+}
+
+.download-1,
+.download-2{
+    width: 100%;
+    margin-left: 0;
+}
+}
+
+
